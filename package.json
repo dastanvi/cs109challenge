@@ -1,0 +1,15 @@
+{
+  "name": "bayesian-number-genie",
+  "version": "1.0.0",
+  "description": "A Bayesian approach to the number guessing game using information gain",
+  "scripts": {
+    "start": "python -m http.server 3000",
+    "dev": "python -m http.server 3000"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dastanvi/cs109challenge.git"
+  },
+  "author": "",
+  "license": "MIT"
+}
